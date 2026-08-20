@@ -1,0 +1,7 @@
+{
+  "configured": false,
+  "reference_set": ["示例简历-张三.md"],
+  "alias": "张三",
+  "last_updated": "2026-08-14",
+  "note": "示例配置：上传真实简历后首次使用会自动引导重新配置参考集"
+}
